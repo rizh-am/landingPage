@@ -1,38 +1,45 @@
-*{
-    border: 1px solid;
+/* Importing font(s) */
+@import url("https://googleapis.com");
+
+* {
+  border: 1px solid red;
 }
 
-header{
-    display: flex;
-    justify-content: space-between;
-    padding: 8px;
+body {
+  font-family: "Roboto", "Courier", sans-serif;
 }
 
-.header-links{
-    display: flex;
-    gap: 16px;
-    list-style-type: none;
-    margin: 0px;
-    padding: 0px;
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
 }
 
-.hero{
-    display: flex;
-    justify-content: space-around;
-    padding: 8px;
+.header-links {
+  display: flex;
+  gap: 16px;
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
 }
 
-.hero-image{
-    height: 50px;
-    width: 50px;
+.hero {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px;
+}
+
+.hero-image {
+  height: 50px;
+  width: 50px;
 }
 
 .additional-info {
-    display:flex;
-    flex-direction:column;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.info-image{
-    display: flex;
+.info-image {
+  display: flex;
 }
