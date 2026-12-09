@@ -1,5 +1,4 @@
-/* Importing font(s) */
-@import url("https://googleapis.com");
+/* Importing font */
 @import url("https://fonts.googleapis.com/css2?family=Peralta&display=swap");
 
 body {
@@ -7,7 +6,6 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  align-self: center;
   padding: 0px;
   margin: 0px;
 }
@@ -35,10 +33,7 @@ button {
 
 a {
   text-decoration: none;
-}
-
-ul {
-  text-decoration-style: none;
+  color: inherit;
 }
 
 .logo {
@@ -215,12 +210,14 @@ p {
 }
 
 .footer {
-  margin: o;
+  margin: 0;
   margin-top: 0px;
   padding: 16px;
   background-color: rgb(199, 249, 253);
   text-align: center;
   font-size: 13px;
   font-weight: 600;
-  color: #514f4f;
+  color: #353350;
+  font-family: "Roboto";
+  font-style: italic;
 }
