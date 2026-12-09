@@ -7,7 +7,10 @@
 }
 
 body {
-  font-family: "Roboto", "Courier", sans-serif;
+  font-family: "Peralta", "Roboto", "Courier", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 header {
@@ -44,6 +47,14 @@ header {
   flex-wrap: wrap;
   justify-content: space-around;
   padding: 8px;
+  gap: 16px;
+  background-image: url(Assets/hero-background-3.png);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .hero-image {
@@ -57,11 +68,78 @@ header {
   align-items: center;
 }
 
-.info-image {
+.info-panel {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
   margin: 16px;
+  padding: 16px;
   justify-content: center;
   align-items: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  padding: 16px;
+  height: 325px;
+  width: 300px;
+}
+
+.name {
+  height: 45px;
+  width: auto;
+}
+
+.info-image {
+  height: auto;
+  width: 150px;
+  background-color: rgb(0, 0, 0, 0.4);
+}
+
+.pocket {
+  background-color: green;
+}
+
+.holliday {
+  background-color: orangered;
+}
+
+.mina {
+  background-color: maroon;
+}
+
+.silver {
+  background-color: Orange;
+}
+
+.hero-tag {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero-tag-pill {
+  padding: 4px 8px;
+  border: 2px solid rgb(50, 50, 50);
+  font-size: 13px;
+  text-transform: uppercase;
+  text-shadow: none;
+  box-shadow: 0px 5px 0px -1px rgba(0, 0, 0, 0.3);
+  background-color: rgba(240, 212, 212, 0.632);
+}
+
+.hero-tag-pill.one {
+  transform: rotate(-2deg);
+}
+
+.hero-tag-pill.two {
+  transform: rotate(1deg);
+}
+
+.hero-tag-pill.three {
+  transform: rotate(2deg);
 }
