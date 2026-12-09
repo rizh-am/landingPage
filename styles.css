@@ -11,6 +11,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  align-self: center;
 }
 
 header {
@@ -48,13 +49,25 @@ header {
   justify-content: space-around;
   padding: 8px;
   gap: 16px;
-  background-image: url(Assets/hero-background-3.png);
+  background-image: url(Assets/hero-background-2.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 1000px;
+  width: auto;
+  flex: 1 1 auto;
+  background-color: black;
 }
 
 .hero-content {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
+  color: beige;
+}
+
+.hero div {
+  align-self: center;
 }
 
 .hero-image {
@@ -66,6 +79,7 @@ header {
   display: flex;
   flex-direction: column;
   align-items: center;
+  background-color: greenyellow;
 }
 
 .info-panel {
@@ -142,4 +156,25 @@ header {
 
 .hero-tag-pill.three {
   transform: rotate(2deg);
+}
+
+.quote-box {
+  padding: 32px;
+  text-align: center;
+}
+
+.banner {
+  display: flex;
+  padding: 16px;
+  justify-content: space-evenly;
+}
+
+.banner-button {
+  text-transform: uppercase;
+}
+
+.footer {
+  margin: auto;
+  margin-bottom: auto;
+  padding: 16px;
 }
