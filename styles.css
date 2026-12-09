@@ -1,5 +1,6 @@
 /* Importing font(s) */
 @import url("https://googleapis.com");
+@import url("https://fonts.googleapis.com/css2?family=Peralta&display=swap");
 
 * {
   border: 1px solid red;
@@ -12,7 +13,20 @@ body {
 header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 8px;
+  flex-wrap: wrap;
+  background-color: #070707;
+  font-family: "Peralta", "Roboto", sans-serif;
+}
+
+.logo {
+  flex-shrink: 0;
+}
+
+.logo-image {
+  height: 50px;
+  width: auto;
 }
 
 .header-links {
@@ -21,17 +35,20 @@ header {
   list-style-type: none;
   margin: 0px;
   padding: 0px;
+  flex-wrap: wrap;
+  color: beige;
 }
 
 .hero {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-around;
   padding: 8px;
 }
 
 .hero-image {
-  height: 50px;
-  width: 50px;
+  height: 300px;
+  width: auto;
 }
 
 .additional-info {
@@ -42,4 +59,9 @@ header {
 
 .info-image {
   display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px;
+  justify-content: center;
+  align-items: center;
 }
