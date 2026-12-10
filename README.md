@@ -12,9 +12,9 @@ At first, I thought of scrapping the repo, and creating a new one, but I realise
 
 ![Page Screenshot](Assets/screenshot.png)
 
-Built withL HTML, CSS
+## Built with: HTML, CSS
 
-What I learned:
+## What I learned:
 
 - Revised CSS selectors, colours, cascade, alignment, flexbox
 - Image positioning and stretching
@@ -24,7 +24,7 @@ What I learned:
 - Viewport height
 - Basic animations and shadows
 
-Credits / disclaimer:
+> Credits / disclaimer:
 
-- Unofficial fan page. Not affiliated with or endorsed by Valve. Deadlock and all related art and characters are © Valve Corporation.
-- Built for The Odin Project Landing Page Assignment.
+> Unofficial fan page. Not affiliated with or endorsed by Valve. Deadlock and all related art and characters are © Valve Corporation.
+> Built for The Odin Project Landing Page Assignment.

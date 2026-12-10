@@ -1,5 +1,6 @@
 /* Importing font */
 @import url("https://fonts.googleapis.com/css2?family=Peralta&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Roboto");
 
 body {
   font-family: "Peralta", "Roboto", "Courier", sans-serif;
