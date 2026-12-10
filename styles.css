@@ -29,6 +29,7 @@ button {
   background-color: antiquewhite;
   font-weight: 600;
   color: rgb(41, 82, 33);
+  text-transform: uppercase;
 }
 
 a {
@@ -81,6 +82,7 @@ a {
 
 h1 {
   font-size: 32px;
+  margin: 8px;
 }
 
 p {
@@ -232,10 +234,6 @@ p {
   color: #2e2c43;
 }
 
-.banner-button {
-  text-transform: uppercase;
-}
-
 .footer {
   margin: 0;
   margin-top: 0px;
@@ -247,4 +245,45 @@ p {
   color: #353350;
   font-family: "Roboto";
   font-style: italic;
+}
+
+/* Animation (Totally unnecessary for this assignment) */
+
+.button-animation {
+  transition-duration: 0.4s;
+}
+
+.button-animation:hover {
+  cursor: pointer;
+  background-color: #dd6638;
+  color: #000;
+  animation: wiggle 0.3s ease-in-out;
+}
+
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(-1deg);
+  }
+  40% {
+    transform: rotate(1deg);
+  }
+  60% {
+    transform: rotate(-2deg);
+  }
+  80% {
+    transform: rotate(2deg);
+  }
+}
+
+.pill-animation:hover {
+  transform: rotate(0deg);
+}
+
+.lash-animation:hover {
+  opacity: 0%;
+  background-image: url(#);
 }
