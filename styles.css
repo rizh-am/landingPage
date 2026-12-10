@@ -282,8 +282,3 @@ p {
 .pill-animation:hover {
   transform: rotate(0deg);
 }
-
-.lash-animation:hover {
-  opacity: 0%;
-  background-image: url(#);
-}
