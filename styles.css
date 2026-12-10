@@ -224,6 +224,7 @@ p {
   font-size: 32px;
   background-color: rgb(179, 205, 179);
   color: rgb(82, 82, 79);
+  text-align: center;
 }
 
 .heroes-pill {

@@ -4,17 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles.css" />
-    <link
-      href="http://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900"
-      rel="stylesheet"
-      type="text/css"
-    />
+    <link href="https://googleapis.com" rel="stylesheet" type="text/css" />
     <title>Deadlock | Cursed Apple Awaits</title>
     <link rel="icon" type="image/png" href="Assets/favicon.png" />
   </head>
   <body>
     <header class="header">
-      <div class="logo"><img src="Assets/Logo-2.svg" class="logo-image" /></div>
+      <div class="logo">
+        <img src="Assets/Logo-2.svg" class="logo-image" alt="Deadlock Logo" />
+      </div>
       <ul class="header-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#heroes">Heroes</a></li>
@@ -28,18 +26,26 @@
           The Cursed Apple is ever changing, and these streets are nothing like
           you remember.
         </p>
-        <button class="button-animation"><a href="#join">Sign Up</a></button>
+        <a href="#join"><button class="button-animation">Sign Up</button></a>
       </div>
       <div>
-        <img src="Assets/hero-image-2.webp" class="hero-image" />
+        <img
+          src="Assets/hero-image-2.webp"
+          class="hero-image"
+          alt="City Never Sleeps"
+        />
       </div>
     </div>
     <div class="additional-info" id="heroes">
       <h3 class="info-text">Meet some of our heroes</h3>
       <div class="info-panel">
         <div class="card pocket card-animation">
-          <img class="name" src="Assets/Pocket_name.svg" />
-          <img class="info-image" src="Assets/Pocket_card.png" alt="Pocket" />
+          <img class="name" src="Assets/Pocket_name.svg" alt="Pocket" />
+          <img
+            class="info-image"
+            src="Assets/Pocket_card.png"
+            alt="Pocket Image"
+          />
           <div class="hero-tag">
             <div class="hero-tag-pill one pill-animation">Trickster</div>
             <div class="hero-tag-pill two pill-animation">Burst Damage</div>
@@ -47,11 +53,11 @@
           </div>
         </div>
         <div class="card holliday card-animation">
-          <img class="name" src="Assets/Holliday_name.svg" />
+          <img class="name" src="Assets/Holliday_name.svg" alt="Holliday" />
           <img
             class="info-image"
             src="Assets/Holliday_card.png"
-            alt="Holliday"
+            alt="Holliday Image"
           />
           <div class="hero-tag">
             <div class="hero-tag-pill two pill-animation">Crackshot</div>
@@ -60,17 +66,21 @@
           </div>
         </div>
         <div class="card mina card-animation">
-          <img class="name" src="Assets/Mina_name.svg" />
-          <img class="info-image" src="Assets/Mina_card.png" alt="Mina" />
+          <img class="name" src="Assets/Mina_name.svg" alt="Mina" />
+          <img class="info-image" src="Assets/Mina_card.png" alt="Mina Image" />
           <div class="hero-tag">
-            <div class="hero-tag-pill three pill-animation">Harrasser</div>
+            <div class="hero-tag-pill three pill-animation">Harasser</div>
             <div class="hero-tag-pill one pill-animation">Nimble</div>
             <div class="hero-tag-pill two pill-animation">Vexing</div>
           </div>
         </div>
         <div class="card silver card-animation">
-          <img class="name" src="Assets/Silver_name.svg" />
-          <img class="info-image" src="Assets/Silver_card.png" alt="Silver" />
+          <img class="name" src="Assets/Silver_name.svg" alt="Silver" />
+          <img
+            class="info-image"
+            src="Assets/Silver_card.png"
+            alt="Silver Image"
+          />
           <div class="hero-tag">
             <div class="hero-tag-pill two pill-animation">Feral</div>
             <div class="hero-tag-pill three pill-animation">Hot Mess</div>
@@ -79,11 +89,11 @@
         </div>
 
         <div class="card lash card-animation">
-          <img class="name" src="Assets/Lash_name.svg" />
+          <img class="name" src="Assets/Lash_name.svg" alt="Lash" />
           <img
             class="info-image lash-animation"
             src="Assets/Lash_card.png"
-            alt="Lash"
+            alt="Lash Image"
           />
           <div class="hero-tag">
             <div class="hero-tag-pill three pill-animation">Initiator</div>
@@ -94,41 +104,49 @@
       </div>
     </div>
 
-    <figure class="quote-box">
+    <section class="quote-box">
       <h2 class="big-quote" id="quotes">Wisdom from Lash</h2>
-      <blockquote class="big-quote">
-        You know, it's important to give back. That's why I'm taking 3% of my
-        earnings a day and donating them to Lash Back. It's my charity dedicated
-        to children who kinda suck.
-      </blockquote>
-      <figcaption class="person-name">- The Lash</figcaption>
-      <blockquote class="big-quote">
-        Not today, my friend. The Lash is offering his beautiful physique to a
-        life-drawing class.
-      </blockquote>
-      <figcaption class="person-name">- Jacob Lash</figcaption>
-      <blockquote class="big-quote">
-        You were looking to summon a god, right? Well, here I am.
-      </blockquote>
-      <figcaption class="person-name">- God's Gift to Combat</figcaption>
-      <blockquote class="big-quote">
-        It's fine. The Lash doesn't crash parties he's not invited to, cause no
-        party worth going to would ever not invite The Lash.
-      </blockquote>
-      <figcaption class="person-name">- Founder: Lash Back Charity</figcaption>
-    </figure>
-    <div class="banner">
+      <figure>
+        <blockquote class="big-quote">
+          You know, it's important to give back. That's why I'm taking 3% of my
+          earnings a day and donating them to Lash Back. It's my charity
+          dedicated to children who kinda suck.
+        </blockquote>
+        <figcaption class="person-name">- The Lash</figcaption>
+      </figure>
+      <figure>
+        <blockquote class="big-quote">
+          Not today, my friend. The Lash is offering his beautiful physique to a
+          life-drawing class.
+        </blockquote>
+        <figcaption class="person-name">- Jacob Lash</figcaption>
+      </figure>
+      <figure>
+        <blockquote class="big-quote">
+          You were looking to summon a god, right? Well, here I am.
+        </blockquote>
+        <figcaption class="person-name">- God's Gift to Combat</figcaption>
+      </figure>
+      <figure>
+        <blockquote class="big-quote">
+          It's fine. The Lash doesn't crash parties he's not invited to, cause
+          no party worth going to would ever not invite The Lash.
+        </blockquote>
+        <figcaption class="person-name">
+          - Founder: Lash Back Charity
+        </figcaption>
+      </figure>
+    </section>
+    <div class="banner" id="join">
       <div>
         <div class="banner-text">
           Join our <span class="heroes-pill pill-animation"> heroes </span> to
           kill a god
         </div>
       </div>
-      <button class="button-animation" id="join">
-        <a href="https://www.playdeadlock.com/cityneversleeps" target="_blank"
-          >sign up</a
-        >
-      </button>
+      <a href="https://www.playdeadlock.com/cityneversleeps" target="_blank">
+        <button class="button-animation">sign up</button>
+      </a>
     </div>
     <div class="footer">
       <a href="https://www.theodinproject.com/" target="_blank"
