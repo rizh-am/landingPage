@@ -12,7 +12,10 @@ At first, I thought of scrapping the repo, and creating a new one, but I realise
 
 ![Page Screenshot](Assets/screenshot.png)
 
-## Built with: HTML, CSS
+## Built with:
+
+- HTML
+- CSS
 
 ## What I learned:
 
